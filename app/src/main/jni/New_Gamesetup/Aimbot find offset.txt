@@ -1,0 +1,107 @@
+/*
+ ==================================================================
+   GUIDE FOR EXTRACTING OFFSETS FROM POLYFIELD (ANDROID)
+ ==================================================================
+
+ 1. Download the Polyfield APK
+ 2. Extract the APK (using ZArchiver or a similar tool)
+ 3. Locate these files:
+    - lib/arm64-v8a/libil2cpp.so
+    - assets/bin/Data/Managed/Metadata/global-metadata.dat
+
+ 4. Copy these 2 files to a folder on your PC
+
+ ==================================================================
+   RUNNING IL2CPP DUMPER
+ ==================================================================
+
+ 1. Download Il2CppDumper (GitHub: Perfare/Il2CppDumper)
+ 2. Open Il2CppDumper.exe
+ 3. Select the file: libil2cpp.so
+ 4. Select the file: global-metadata.dat
+ 5. Choose the option: "Dump"
+ 6. Wait for the files to be generated, especially dump.cs
+
+ ==================================================================
+   WHERE TO LOOK FOR OFFSETS IN dump.cs
+ ==================================================================
+
+ After opening dump.cs, search for the terms below:
+*/
+
+/*
+ ==================================================================
+   KEYWORDS FOR AIMBOT (COPY AND USE WITH CTRL+F)
+ ==================================================================
+
+ // ========== TO FIND THE CAMERA ==========
+ "CameraController"
+ "FirstPersonController"  
+ "FPSController"
+ "MouseLook"
+ "PlayerCamera"
+ "ViewCamera"
+ "CameraTarget"
+ "MainCamera"
+ "GetAxis"
+ "mouseX"
+ "mouseY"
+ 
+ // ========== TO FIND ROTATION ==========
+ "rotation"
+ "eulerAngles"
+ "localRotation"
+ "lookRotation"
+ "xRotation"
+ "yRotation"
+ "m_XAxis"
+ "m_YAxis"
+ "LookDirection"
+"AimDirection"
+"ViewDirection"
+
+// ========== FOR FINDING AIMBOT ==========
+"Aim"
+"Target"
+"LockOn"
+"ClosestTarget"
+"GetClosest"
+"AutoAim"
+"AimAssist"
+"SmoothRotation"
+" _LookDir"
+
+// ========== FOR FINDING PLAYERS ==========
+"PlayerList"
+"EnemyList"
+"GetPlayers"
+"FindPlayer"
+"GetClosestPlayer"
+"GetDistance"
+"IsAlive"
+"Health"
+"Team"
+"isLocalPlayer"
+
+// ========== FOR FINDING BONES (RAYS) ==========
+"Head"
+"Chest"
+"Neck"
+"Spine"
+"HitBox"
+"AimPoint"
+"GetBone"
+"Transform"
+"position"
+*/
+
+Summary of what you need to do:
+
+Step Action
+1 Extract libil2cpp.so and global-metadata.dat from the game
+2 Run Il2CppDumper using these 2 files
+3 Open the generated dump.cs
+4 Search for the keywords I listed
+5 Note down the offsets for the classes/fields
+6 Replace the values ​​in the code above
+7 Compile and test

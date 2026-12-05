@@ -1,0 +1,26 @@
+// FILL: NpcControl ka kill/Die method RVA (32-bit). Jab tak na mile, comment rakho.
+// #define AK_KILL_32_LIT   "0x0000000"
+// #define AK_KILL_64_LIT   "0x???????"
+
+#if IS_64BIT
+  #ifdef AK_KILL_64_LIT
+    #define AK_KILL_OFF AK_KILL_64_LIT
+  #endif
+#else
+  #ifdef AK_KILL_32_LIT
+    #define AK_KILL_OFF AK_KILL_32_LIT
+  #endif
+#endif
+
+// Hook nahi lagta. Sirf kill function ka pointer set hota hai.
+// Kill call main.cpp ke new_NpcControlUpdate se hota hai (ek hi enemy hook).
+inline void SetupAutoKillHook() {
+#ifdef AK_KILL_OFF
+    void *killAddr = (void *) getAbsoluteAddress("libil2cpp.so", string2Offset(AK_KILL_OFF));
+    if (killAddr == nullptr) { LOGD("AutoKill kill addr null, skip"); return; }
+    _instakill = (void (*)(void *)) killAddr;
+    LOGD("AutoKill ready");
+#else
+    LOGD("AutoKill offset not provided, skip");
+#endif
+}
