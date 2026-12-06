@@ -15,8 +15,8 @@ A floating mod menu for a Unity (IL2CPP) Android game. Java overlay menu + nativ
 
 <p align="center">
   <img src="https://github.com/gp372859-byte/Key/blob/main/Screenshot_20261205-211951.png" width="260" alt="Login screen">
-  <img src="screenshots/menu.png" width="260" alt="Mod menu">
-  <img src="screenshots/fov.png" width="260" alt="FOV circle">
+  <img src="https://github.com/gp372859-byte/Key/blob/main/Screenshot_20261205-212623.png" width="260" alt="Mod menu">
+  <img src="https://github.com/gp372859-byte/Key/blob/main/Screenshot_20261205-212515.png" width="260" alt="FOV circle">
 </p>
 
 ---
