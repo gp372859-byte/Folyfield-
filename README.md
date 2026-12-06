@@ -1,4 +1,4 @@
-# Polyfield Mod Menu
+# Polyfield. Mod Menu
 
 A floating mod menu for a Unity (IL2CPP) Android game. Java overlay menu + native C++ hooks, with a key login screen.
 
@@ -7,11 +7,6 @@ A floating mod menu for a Unity (IL2CPP) Android game. Java overlay menu + nativ
 ---
 
 ## 📸 Screenshots
-
-<!--
-  Photos ko repo mein `screenshots/` folder mein upload karo
-  (Add file -> Upload files), phir neeche ke file naam unse match karo.
--->
 
 <p align="center">
   <img src="https://github.com/gp372859-byte/Key/blob/main/Screenshot_20261205-211951.png" width="260" alt="Login screen">
@@ -139,9 +134,20 @@ Put the resulting hash into `VALID_KEY_HASHES` in `Login.java`.
 
 ## 🙏 Credits
 
-- Floating mod menu base: [MrDarkRXx/DarkMod-Floating](https://github.com/MrDarkRXx/DarkMod-Floating)
-- Modded by **Raj Vishvakarma** · [YouTube](https://youtube.com/@sarthibroayd)
+This project is built on top of **[LGLTeam/Android-Mod-Menu](https://github.com/LGLTeam/Android-Mod-Menu)** (floating mod menu template for IL2CPP / native Android games). Thanks to the people whose work that template is based on:
+
+- [Octowolve / Escanor](https://github.com/z3r0Sec/Substrate-Template-With-Mod-Menu): mod menu and hooking
+- [VanHoevenTR](https://github.com/LGLTeam/VanHoevenTR_Android_Mod_Menu): mod menu
+- [MrIkso](https://github.com/MrIkso/FloatingModMenu): first mod menu template
+- [MJx0 (Ruit)](https://github.com/MJx0/KittyMemory): KittyMemory
+- [Rprop](https://github.com/Rprop/And64InlineHook): And64InlineHook
+
+Some JNI helper code (dialog / toast / overlay permission) comes from [MrDarkRXx/DarkMod-Floating](https://github.com/MrDarkRXx/DarkMod-Floating).
+
+Added in this project: key login panel, money/speed/aimbot/auto-kill features, enemy health check and the missing-offset notifier.
+
+Modded by **Raj Vishvakarma** · [YouTube](https://youtube.com/@sarthibroayd)
 
 ## 📄 License
 
-Add your license here (for example MIT).
+**GNU General Public License v3.0**, same as the base project. If you share this project (source or built APK), keep this license and make the source available. See [`LICENSE`](LICENSE).
