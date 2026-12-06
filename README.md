@@ -1,4 +1,4 @@
-# 🧟 [GAME NAME] Mod Menu
+# Polyfield Mod Menu
 
 A floating mod menu for a Unity (IL2CPP) Android game. Java overlay menu + native C++ hooks, with a key login screen.
 
